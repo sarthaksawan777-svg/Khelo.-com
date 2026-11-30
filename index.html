@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071a2b">
+  <title>Khelo.com — Gear Better. Play Better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">FREE SHIPPING ON ORDERS ABOVE ₹1,999 <span>•</span> BUILT FOR THE GAME</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">K</span><span>KHELO<span class="yellow">.COM</span><small>GEAR BETTER. PLAY BETTER.</small></span></a>
+    <nav class="desktop-nav"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#why">Our promise</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">♡ <span id="wishCount">0</span></button>
+      <button class="cart-btn" id="cartOpen">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+  <div class="search-strip hidden" id="searchStrip"><input id="searchInput" type="search" placeholder="Search bats, gloves, shoes..."><button id="clearSearch">✕</button></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THE CRICKET COLLECTION / 2026</div>
+        <h1>GEAR UP FOR<br><em>GREATER</em><br>MOMENTS.</h1>
+        <p>Every run starts with the right gear. Discover cricket essentials made for your next big innings.</p>
+        <a class="primary-btn" href="#shop">SHOP THE COLLECTION <b>↗</b></a>
+        <div class="hero-stats"><div><strong>100%</strong><small>GAME READY</small></div><div><strong>24/7</strong><small>ONLINE STORE</small></div><div><strong>01</strong><small>LOVE FOR CRICKET</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <div class="hero-visual" role="img" aria-label="Stylised cricket stadium, bat and ball artwork"></div>
+        <div class="hero-sticker">PLAY<br><b>BOLD.</b></div>
+        <div class="hero-caption">BUILT FOR THE<br><b>BOUNDARY.</b></div>
+      </div>
+    </section>
+
+    <section class="trust-row" id="why">
+      <div>✦ <span><b>QUALITY FIRST</b><small>Gear picked for performance</small></span></div>
+      <div>◈ <span><b>CRICKET ONLY</b><small>Made for every format</small></span></div>
+      <div>↗ <span><b>SECURE CHECKOUT</b><small>Demo checkout experience</small></span></div>
+      <div>◎ <span><b>PLAYER SUPPORT</b><small>Here for your game</small></span></div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">FIND YOUR EDGE</div><h2>SHOP BY <em>CATEGORY</em></h2></div><span class="side-note">THE RIGHT KIT CHANGES EVERYTHING.</span></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Bats"><img src="https://images.unsplash.com/photo-1624880357913-a8539238245b?auto=format&fit=crop&w=700&q=80" alt="Cricket bat"><span>01 / EQUIPMENT</span><b>CRICKET BATS</b><i>↗</i></button>
+        <button class="category-card" data-category="Protection"><img src="https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?auto=format&fit=crop&w=700&q=80" alt="Cricket equipment"><span>02 / PROTECTION</span><b>PADS & GLOVES</b><i>↗</i></button>
+        <button class="category-card" data-category="Clothing"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=700&q=80" alt="Sports clothing"><span>03 / APPAREL</span><b>TEAM WEAR</b><i>↗</i></button>
+        <button class="category-card" data-category="Shoes"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" alt="Sports shoes"><span>04 / FOOTWORK</span><b>CRICKET SHOES</b><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-heading"><div><div class="eyebrow">PICK YOUR PERFORMANCE</div><h2>THE <em>LINE-UP</em></h2></div><span class="side-note" id="productStatus">CURATED CRICKET ESSENTIALS</span></div>
+      <div class="shop-controls">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All gear</button><button class="filter" data-filter="Bats">Bats</button><button class="filter" data-filter="Protection">Protection</button><button class="filter" data-filter="Clothing">Clothing</button><button class="filter" data-filter="Shoes">Shoes</button><button class="filter" data-filter="Accessories">Accessories</button>
+        </div>
+        <select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select>
+      </div>
+      <div class="product-grid" id="productGrid"><div class="loading">LOADING THE LINE-UP...</div></div>
+      <p class="api-note" id="apiNote">Product catalogue loading…</p>
+    </section>
+
+    <section class="promo">
+      <div><div class="eyebrow">THIS IS YOUR CREASE</div><h2>OWN YOUR<br><em>INNINGS.</em></h2><p>Train hard. Play fearless. Repeat.</p><a href="#shop" class="primary-btn">EXPLORE ALL GEAR ↗</a></div>
+      <div class="promo-ball">K<span>•</span></div>
+    </section>
+
+    <section class="newsletter">
+      <div><div class="eyebrow">STAY IN THE GAME</div><h2>GOOD GEAR. <em>GOOD NEWS.</em></h2><p>Get new drops and cricket updates in your inbox.</p></div>
+      <form id="newsletterForm"><input type="email" placeholder="Your email address" required><button class="primary-btn">JOIN THE CLUB ↗</button></form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">K</span><span>KHELO<span class="yellow">.COM</span><small>GEAR BETTER. PLAY BETTER.</small></span></a><p>Made for the love of cricket. © 2026 Khelo.com</p><div><a href="#shop">Shop</a><a href="#why">Our promise</a><a href="mailto:hello@khelo.example">Contact</a></div></footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head"><div><div class="eyebrow">YOUR PICKS</div><h3>YOUR BAG <span id="drawerCount">(0)</span></h3></div><button class="close-btn" data-close>✕</button></div>
+    <div id="cartItems" class="drawer-items"><p class="empty">Your bag is waiting for its first pick.</p></div>
+    <div class="drawer-bottom"><div class="total-line"><span>Subtotal</span><b id="cartTotal">₹0</b></div><small>Shipping and taxes calculated at checkout.</small><button class="primary-btn full" id="checkoutBtn">CONTINUE TO CHECKOUT ↗</button></div>
+  </aside>
+  <aside class="drawer" id="wishDrawer" aria-label="Wishlist">
+    <div class="drawer-head"><div><div class="eyebrow">SAVED FOR LATER</div><h3>YOUR WISHLIST</h3></div><button class="close-btn" data-close>✕</button></div>
+    <div id="wishItems" class="drawer-items"><p class="empty">No saved gear yet.</p></div>
+  </aside>
+
+  <div class="modal hidden" id="checkoutModal">
+    <div class="modal-card"><button class="close-btn modal-close" data-close>✕</button><div class="eyebrow">ALMOST GAME TIME</div><h2>DEMO <em>CHECKOUT</em></h2><p>This is a front-end demo. No payment will be collected and no order will be placed.</p>
+      <form id="checkoutForm"><label>Full name<input required placeholder="Your name"></label><label>Mobile number<input required inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number"></label><label>Delivery address<textarea required placeholder="House no., street, city, PIN code"></textarea></label><button class="primary-btn full">PLACE DEMO ORDER ↗</button></form>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
